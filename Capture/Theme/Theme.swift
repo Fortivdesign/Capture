@@ -13,7 +13,7 @@ enum Theme {
     static let lavender = Color(red: 0.776, green: 0.722, blue: 0.910)
     static let blush = Color(red: 0.969, green: 0.741, blue: 0.788)
 
-    static let avatarPalette: [Color] = [.accent, .sunshine, .sky, .mint, .lavender, .blush]
+    static let avatarPalette: [Color] = [Theme.accent, Theme.sunshine, Theme.sky, Theme.mint, Theme.lavender, Theme.blush]
 
     static func avatarColor(for seed: Int) -> Color {
         avatarPalette[abs(seed) % avatarPalette.count]
